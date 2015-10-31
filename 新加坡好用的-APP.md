@@ -5,3 +5,8 @@
 - :taxi:
   
   * [GrabTaxi](http://grabtaxi.com/singapore/)
+  * Uber
+
+- bus@sg
+- SG NextBus
+- Singapore Maps (Streetdirectory)

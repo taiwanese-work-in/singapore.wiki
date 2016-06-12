@@ -1,2 +1,2 @@
 * <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a> 本著作係採用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">創用 CC 姓名標示 4.0 國際 授權條款</a>授權。使用本 Wiki，即表示同意上述授權條款。在標示來源的前提下，您可以散佈、改作本 Wiki 的內容。
-* 除了直接編輯 wiki，若有想提供的片段資料但不想負責編輯，也歡迎開 [issues](https://github.com/taiwanese-work-in/singapore/issues) 提供。
+* wiki 編輯權限目前是開放的，請直接編輯即可。不知道該分類在哪裡、有任何疑問等，也歡迎開 [issues](https://github.com/taiwanese-work-in/singapore/issues) 提供。

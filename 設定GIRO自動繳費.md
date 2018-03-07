@@ -4,6 +4,7 @@ GIRO (General Interbank Recurring Order) 是一個自動繳款的機制，可以
 * 三大電信商手機、網路費 SingTel, StarHub, M1 Limited
 * 銀行信用卡費
 * 銀行定期定額基金投資
+* 健身房會費
 * 等等... DBS 支援的完整列表在此： [GIRO Billing Organisation]
 
 DBS 設定的方法是

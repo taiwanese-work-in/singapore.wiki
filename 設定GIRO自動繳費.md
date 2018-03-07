@@ -1,7 +1,7 @@
 GIRO (General Interbank Recurring Order) 是一個自動繳款的機制，可以用來自動扣繳以下費用
 
 * 水電費 (SP Group)
-* 三大電信商手機、網路費 SingTel, Starhub, M1 Limited
+* 三大電信商手機、網路費 SingTel, StarHub, M1 Limited
 * 銀行信用卡費
 * 銀行定期定額基金投資
 * 等等... DBS 支援的完整列表在此： [GIRO Billing Organisation]
